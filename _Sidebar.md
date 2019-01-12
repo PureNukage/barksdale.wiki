@@ -2,6 +2,8 @@
 
 [[Glossary]]
 
-`World:`
+```
+World:
 
-`* [[Ownership of Chunks and Tiles]]`
+* [[Ownership of Chunks and Tiles]]
+```
