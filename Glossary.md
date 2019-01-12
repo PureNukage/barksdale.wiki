@@ -4,3 +4,7 @@ CITIZEN - An AI that is friendly and just wants to buy PRODUCT. Think of them li
 
 PRODUCT - Drugs. The stuff we sellin' 
 
+CHUNK - A collection of TILES in the world. Think of it like a region in Total War or a country in Risk. 
+
+
+
