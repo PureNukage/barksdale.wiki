@@ -3,6 +3,7 @@
 [[Glossary]]
 
 Controller:
+* [[Keybinds / Controls ]]
 * [[Camera]]
 
 World:
