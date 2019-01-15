@@ -1,7 +1,0 @@
-# CRIME
-
-## goon
-
-# NEUTRAL
-
-## civilian
