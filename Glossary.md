@@ -8,7 +8,7 @@ PRODUCT - Drugs. The stuff we sellin'
 
 TILES - A 32x32 tile making up the world. 
 
-CHUNK - A collection of TILES in the world. Think of it like a region in Total War or a country in Risk. 
+CHUNK - A collection of TILES in the world.
 
-
+REGION - A CHUNK but specifically named and has ownership. 
 
