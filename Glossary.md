@@ -2,7 +2,7 @@ PLAYER - Either THE PLAYER or a rival GANG. An entity with the ability to win th
 
 GANG - An AI with the same goal as the player: to rule the streets. Can be made friendly or enemy. 
 
-CIVILIAN - An AI that is friendly and just wants to buy PRODUCT. Think of them like creeps, they exist to get farmed. 
+CIVILIAN - An AI that is friendly and just wants to buy PRODUCT. Think of them like creeps, they exist to be farmed. 
 
 PRODUCT - Drugs. The stuff we sellin' 
 
