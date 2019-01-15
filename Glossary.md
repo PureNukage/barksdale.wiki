@@ -19,3 +19,6 @@ A collection of TILES in the world.
 ## REGION 
 A CHUNK but specifically named and has ownership. 
 
+## ZONE
+For abilities that have area-of-effect. Imagine a highlight similar to placing down buildings in 'They are Billions'
+
