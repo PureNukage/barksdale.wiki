@@ -22,7 +22,9 @@ jobs include:
 rank 'hopper'
 
 tout         --attracts customers and acts as lookout
-runner       --hands it over
+                  -pair: select from a list of your runners who you want to pair this tout with 
+runner       --hands over the PRODUCT
+                  -deal: places down a 3x3 ZONE
 
 rank 'muscle'
 
@@ -32,6 +34,3 @@ soldier      --high level; can carry
 
 
 ```
-
-Abilities:
-* deal: places down a 3x3 [ZONE](https://github.com/PureNukage/barksdale/wiki/glossary#zone)
