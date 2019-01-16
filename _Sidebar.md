@@ -10,6 +10,6 @@ World:
 * [[Ownership of Chunks and Tiles]]
 
 Units: 
-* [[Criminal]]
+* [[Goon]]
 * [[Neutral]]
 * [[Law Enforcement]]
