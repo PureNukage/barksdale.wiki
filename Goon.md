@@ -1,5 +1,4 @@
-## goon
-object name for a unit a [PLAYER](https://github.com/PureNukage/barksdale/wiki/glossary#player) can own.
+## goon: object name for a unit a [PLAYER](https://github.com/PureNukage/barksdale/wiki/glossary#player) can own.
 
 goons spawn with random names  
 
