@@ -35,5 +35,3 @@ soldier      --high level; can carry
 
 Abilities:
 * deal: places down a 3x3 [ZONE](https://github.com/PureNukage/barksdale/wiki/glossary#zone)
-
-runner
