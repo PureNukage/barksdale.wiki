@@ -1,0 +1,40 @@
+## goon
+object name for a unit a [PLAYER](https://github.com/PureNukage/barksdale/wiki/glossary#player) can own.
+
+goons spawn with random names  
+
+goons have multiple stats including:
+```
+ stamina      |xxxx----|
+ speed        |xx------|
+ strength     |xxxxx---|
+```
+```
+ dealing
+ guns
+ driving
+```
+
+goons are able to be given different [JOBS](https://github.com/PureNukage/barksdale/wiki/glossary#jobs) given they 
+meet the needed stat requirements and the [PLAYER](https://github.com/PureNukage/barksdale/wiki/glossary#player) has enough [CASH]() or [MONEY]()
+
+jobs include:
+```
+rank 'hopper'
+
+tout         --attracts customers and acts as lookout
+runner       --hands it over
+
+rank 'muscle'
+
+lieutenant   --leadership boost to hoppers; can carry
+enforcer     --low level; can carry 
+soldier      --high level; can carry
+
+
+```
+
+Abilities:
+* deal: places down a 3x3 [ZONE](https://github.com/PureNukage/barksdale/wiki/glossary#zone)
+
+runner
