@@ -12,8 +12,8 @@ a goon can DEAL by himself or as part of a CREW
 ## deal
 
 CREW:DEAL abilities: 
-                    -select stash (which house will we be pulling PRODUCT from)
-                    -draw DEAL ZONE (place down ZONE TILES to indicate where this CREW will sell)
+                    * select stash (which house will we be pulling PRODUCT from)
+                    * draw DEAL ZONE (place down ZONE TILES to indicate where this CREW will sell)
 
 if a goon is part of a CREW, goon will bring MONEY to his LIEUTENANT (who then drops it off at HQ)
 
