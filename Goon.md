@@ -4,9 +4,9 @@ goons spawn with random names
 
 goons have multiple stats including:
 ```
- stamina      |xxxx----|
- speed        |xx------|
- strength     |xxxxx---|
+ smarts        |xxxx----|
+ speed         |xx------|
+ strength      |xxxxx---|
 ```
 ```
  dealing
