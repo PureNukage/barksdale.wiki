@@ -36,8 +36,11 @@ owning a REGION should come with bonus(es)
 ## product
 
 products price is based on civilians demand for it (?) 
+
 can oversaturate a market
+
 a market/demand can move around the map 
+
 
 ## goon
 
@@ -58,6 +61,7 @@ the end of the day)
 ## crew
 
 a CREW is a group of GOONS that are needed to accomplish certain things. 
+
 depending on the task, the CREW might have a different max amount of spots and might not require all spots to be filled.
 
 in order for a CREW to be active, it needs to have a LIEUTENANT. 
@@ -65,6 +69,7 @@ in order for a CREW to be active, it needs to have a LIEUTENANT.
 ## Game Options
 
 change aspect ratio
-volume slider (music; sounds)
-change keybinds
 
+volume slider (music; sounds)
+
+change keybinds
