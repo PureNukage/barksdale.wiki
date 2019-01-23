@@ -3,6 +3,11 @@
 
 every HUMAN should live somewhere (...homelessness?)
 
+  (giving orders)
+units should have a queue of actions they will take. if given an order by the player, the order will be either inserted into the list of priorities if it takes precedence over something else or it will be at the end of the queue and the goon will see to it when he is available
+
+
+
 ## buildings
 
 BUILDINGS can hold HUMANS. different BUILDINGS types can hold different amounts
@@ -16,7 +21,7 @@ or Total War game; the world will also change from day to day
 
 day and night both last 4-6 minutes 
 
-day and night have differences in population, both amount and types; 
+day and night have differences in population, both amount and types; aggressiveness
 
 changes in demand, both amount and location
 
@@ -43,6 +48,8 @@ can oversaturate a market
 
 a market/demand can move around the map 
 
+
+product can be produced from a LAB (requires at least 1 cook)
 
 ## goon
 
