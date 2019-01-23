@@ -1,9 +1,11 @@
 
 ## general
 
-BUILDINGS can hold HUMANS. different BUILDINGS types can hold different amounts
-
 every HUMAN should live somewhere (...homelessness?)
+
+## buildings
+
+BUILDINGS can hold HUMANS. different BUILDINGS types can hold different amounts
 
 ## day night cycle
 
