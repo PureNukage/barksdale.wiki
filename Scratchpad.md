@@ -2,6 +2,7 @@
 ## general
 
 BUILDINGS can hold HUMANS. different BUILDINGS types can hold different amounts
+
 every HUMAN should live somewhere (...homelessness?)
 
 REGION ownership is calculated after every day. the amount of sales that occurred in the REGION are compared and whoever 
