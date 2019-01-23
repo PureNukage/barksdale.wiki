@@ -18,7 +18,8 @@ goons are able to be given different [JOBS](https://github.com/PureNukage/barksd
 meet the needed stat requirements and the [PLAYER](https://github.com/PureNukage/barksdale/wiki/glossary#player) has enough [CASH]() or [MONEY]()
 
 # rank and jobs
-<details><summary>CLICK ME</summary>
+<details>
+
 ```
 rank 'hopper'     (fresh off the streets)
 
