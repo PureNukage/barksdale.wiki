@@ -15,6 +15,7 @@ the over all idea of this is to have NPCs on a loop; a way to pace out the game,
 or Total War game; the world will also change from day to day 
 
 day and night both last 4-6 minutes 
+
 day and night have differences in population, both amount and types; changes in demand, both amount and location
 
 ## upkeep
