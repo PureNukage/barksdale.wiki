@@ -17,11 +17,17 @@ goons have multiple stats including:
 goons are able to be given different [JOBS](https://github.com/PureNukage/barksdale/wiki/glossary#jobs) given they 
 meet the needed stat requirements and the [PLAYER](https://github.com/PureNukage/barksdale/wiki/glossary#player) has enough [CASH]() or [MONEY]()
 
-### rank and jobs
+### ranks, jobs and tasks
 <details>
 
 ```
 rank 'hopper'     (fresh off the streets)
+
+    dealer     (sell product on the street) {
+           tout,
+           lookout,
+           reup,
+    }
 
 tout         --attracts customers and acts as lookout
                   -pair: select from a list of your runners who you want to pair this tout with 
