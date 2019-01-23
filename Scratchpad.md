@@ -50,6 +50,8 @@ the player should be able to get a goon to move PRODUCT between STASHES
 
 a goon can DEAL by himself or as part of a CREW
 
+if a goon is a higher rank than the job they're currently assigned to, they will start to gain unhappiness
+
 ## deal
 
 CREW:DEAL abilities: 
