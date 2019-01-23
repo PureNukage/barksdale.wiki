@@ -17,7 +17,7 @@ goons have multiple stats including:
 goons are able to be given different [JOBS](https://github.com/PureNukage/barksdale/wiki/glossary#jobs) given they 
 meet the needed stat requirements and the [PLAYER](https://github.com/PureNukage/barksdale/wiki/glossary#player) has enough [CASH]() or [MONEY]()
 
-# rank and jobs
+### rank and jobs
 <details>
 
 ```
