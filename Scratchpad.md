@@ -5,9 +5,19 @@ BUILDINGS can hold HUMANS. different BUILDINGS types can hold different amounts
 
 every HUMAN should live somewhere (...homelessness?)
 
+## day night cycle
+
+not sure if there should even be a night time or if its just a 'end of day, next one begins' sort of deal 
+
+the over all idea of this is to have NPCs on a loop; a way to pace out the game, similar to taking turns in a Civilization
+or Total War game; the world will also change from day to day 
+
+## region
+
 REGION ownership is calculated after every day. the amount of sales that occurred in the REGION are compared and whoever 
+has more than 51% owns the REGION. If nobody has more than 51%, it is world owned. 
 
-
+owning a REGION should come with bonus(es) 
 
 ## goon
 
