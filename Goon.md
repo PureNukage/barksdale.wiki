@@ -24,19 +24,22 @@ meet the needed stat requirements and the [PLAYER](https://github.com/PureNukage
 rank 'hopper'     (fresh off the streets)
 
     dealer     (sell product on the street) {
-           tout,
-           lookout,
-           reup,
+           tout,  (carrying and selling)
+           lookout, (attracting customers and watching for hostiles)
+           reup, ()
     }
 
-tout         --attracts customers and acts as lookout
-                  -pair: select from a list of your runners who you want to pair this tout with 
-runner       --hands over the PRODUCT
-                  -deal: places down a 3x3 ZONE
-
 rank 'muscle'     (capable of more than hoppers)
+    
+    general tasks {
+          move package,
+          
+    }
+    
+    lieutenant (a support unit of sorts, gives bonuses to hoppers if in a crew) {
+            
+    }
 
-lieutenant   --leadership boost to hoppers; can carry
 enforcer     --low level; can carry 
 soldier      --high level; can carry
 
