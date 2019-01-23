@@ -21,15 +21,17 @@ meet the needed stat requirements and the [PLAYER](https://github.com/PureNukage
 <details>
 
 ```
-rank 'hopper'     (fresh off the streets)
+rank 'hopper' (fresh off the streets)
 
-    dealer     (sell product on the street) {
+    dealer (sell product on the street) {
            tout,  (carrying and selling)
            lookout, (attracting customers and watching for hostiles)
            reup, ()
     }
 
-rank 'muscle'     (capable of more than hoppers)
+    cook ()
+
+rank 'muscle' (capable of more than hoppers)
     
     general tasks {
           move package,
