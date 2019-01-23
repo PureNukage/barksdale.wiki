@@ -9,10 +9,21 @@ BUILDINGS can hold HUMANS. different BUILDINGS types can hold different amounts
 
 ## day night cycle
 
-not sure if there should even be a night time or if its just a 'end of day, next one begins' sort of deal 
+//not sure if there should even be a night time or if its just a 'end of day, next one begins' sort of deal 
 
 the over all idea of this is to have NPCs on a loop; a way to pace out the game, similar to taking turns in a Civilization
 or Total War game; the world will also change from day to day 
+
+day and night both last 4-6 minutes 
+day and night have differences in population, both amount and types; changes in demand, both amount and location
+
+## upkeep
+
+property tax deducted per day ? week ?
+
+payments to goons happen per day ?
+
+payments from business properties per day ?
 
 ## region
 
@@ -20,6 +31,12 @@ REGION ownership is calculated after every day. the amount of sales that occurre
 has more than 51% owns the REGION. If nobody has more than 51%, it is world owned. 
 
 owning a REGION should come with bonus(es) 
+
+## product
+
+products price is based on civilians demand for it (?) 
+can oversaturate a market
+a market/demand can move around the map 
 
 ## goon
 
