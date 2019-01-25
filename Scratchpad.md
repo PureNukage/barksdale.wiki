@@ -7,7 +7,9 @@ every HUMAN should live somewhere (...homelessness?)
 
 units should have a queue of actions they will take. if given an order by the player, the order will be either inserted into the list of priorities if it takes precedence over something else or it will be at the end of the queue and the goon will see to it when he is available
 
+## connections
 
+the player can get random 'power ups'. these can be in the forms of off map resources, connection to on map resources (small gangs, weapon dealers etc), 
 
 ## buildings
 
